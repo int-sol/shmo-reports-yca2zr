@@ -1,0 +1,917 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Shmo · Korea experiences aggregator · v1</title><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--mut:#6b6b70;--line:#e4e1da;--acc:#0b5cad;--pick:#1f7a3d;--cond:#a86400;--watch:#5b4bb3;--fail:#b3261e;--unk:#6b6b70}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif}
+main{max-width:780px;margin:0 auto;padding:16px 16px 64px}
+header h1{font-size:1.6rem;line-height:1.25;margin:.2em 0 .3em}
+.kicker{color:var(--mut);font-size:.85rem;margin:0;text-transform:uppercase;letter-spacing:.04em}
+.sub{color:var(--mut);margin-top:0}
+h2{font-size:1.3rem;margin:1.8em 0 .5em;padding-top:.4em;border-top:1px solid var(--line)}
+h3{font-size:1.08rem;margin:1.4em 0 .4em}h4{margin:.2em 0 .4em}
+a{color:var(--acc)}a.ref{font-size:.75em;vertical-align:super;text-decoration:none;margin-left:1px;white-space:nowrap}
+.verdict{background:#fff;border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:10px;padding:4px 16px 12px}
+.verdict h2{border:0;margin-top:.6em}
+.short li{margin-bottom:.6em}
+.box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin:12px 0}
+.grid2{display:grid;grid-template-columns:1fr;gap:0 12px}@media(min-width:640px){.grid2{grid-template-columns:1fr 1fr}}
+.note{color:var(--mut);font-size:.9rem}
+.tag{display:inline-block;font-size:.72rem;font-weight:600;padding:1px 7px;border-radius:999px;color:#fff;vertical-align:middle;white-space:nowrap}
+.tag.pick{background:var(--pick)}.tag.cond{background:var(--cond)}.tag.watch{background:var(--watch)}.tag.drop,.tag.fail{background:var(--fail)}.tag.unk{background:var(--unk)}.tag.dec{background:#333}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0;border:1px solid var(--line);border-radius:8px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:.86rem}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#f3f1ec;position:sticky;top:0}
+table.rank td:nth-child(6){min-width:240px}table.rank td:nth-child(2){min-width:150px}
+table.city{min-width:980px}
+.id{color:var(--mut);font-size:.78rem}
+.cards details{background:#fff;border:1px solid var(--line);border-radius:10px;margin:8px 0;padding:0 12px}
+.cards summary{cursor:pointer;padding:10px 0;list-style:none}
+.cards summary::-webkit-details-marker{display:none}
+.cards summary::before{content:"▸ ";color:var(--acc)}details[open] summary::before{content:"▾ "}
+.meta{display:block;color:var(--mut);font-size:.82rem;font-weight:400}
+dl{margin:0 0 10px}dt{font-weight:600;font-size:.85rem;margin-top:8px}dd{margin:2px 0 0}
+.thesis{background:#fff;border:1px solid var(--line);border-radius:10px;padding:2px 14px 10px;margin:14px 0}
+.thesis.watch{border-style:dashed}
+.src{font-size:.82rem;padding-left:22px}.src li{margin:3px 0;word-break:break-word}.d{color:var(--mut)}
+nav.toc{font-size:.88rem;margin:10px 0;display:flex;flex-wrap:wrap;gap:4px 12px}nav.toc a{white-space:nowrap}
+
+.tag{margin-left:3px} td{min-width:90px}</style></head><body><main>
+<header><p class="kicker">Shmo · opportunity research · 8 Dec 2026 (KST)</p>
+<h1>Should we build a one-stop site for tourists to book experiences in Korea?</h1>
+<p class="sub">Pottery, ring making, go-karts, bungee, cooking classes, food tours and more. A desk study of demand, competitors, economics and thesis fit. Labels: <span class="tag pick">V</span> verified primary · <span class="tag cond">S</span> secondary · <span class="tag watch">E</span> estimate · <span class="tag fail">U</span> unverified.</p>
+<nav class="toc"><a href="#s0">0. Verdict</a><a href="#s1">1. What the idea is, and its variants</a><a href="#s2">2. Demand</a><a href="#s3">3. Supply and competitors</a><a href="#s4">4. Supply-side pain and commissions</a><a href="#s5">5. Food experiences</a><a href="#s6">6. Unit economics sketch [E]</a><a href="#s7">7. Thesis fit (five gates)</a><a href="#s8">8. Risks</a><a href="#s9">9. Failures, pivots and acquisitions</a><a href="#s10">10. Domestic comparison</a><a href="#s11">11. Strongest counterarguments to my verdict</a><a href="#s12">12. What would have to be true</a><a href="#s13">13. Next steps</a><a href="#s14">14. Unverified or not found</a></nav></header>
+<p><em>Prepared for Sung Jae Lee · compiled 8 Dec 2026 (KST) · desk research only. No one was contacted and nothing was spent.</em></p>
+<p><strong>Labels used:</strong> <span class="tag pick">V</span> = checked against an official or primary page this session. <span class="tag cond">S</span> = from a secondary source (press, a guide site or a search summary); the link is given but the primary was not opened. <span class="tag watch">E</span> = my own estimate; the arithmetic is shown. <span class="tag fail">U</span> = unverified.</p>
+<hr />
+<section class="verdict"><h2 id="s0">0. Verdict</h2>
+<p><strong>Weak as stated, and outside the thesis.</strong> A tourist-facing website that lists and books Korean one-day experiences already exists several times over. Klook, KKday, GetYourGuide, Viator, Airbnb Experiences, Trazy and Creatrip all list pottery, ring making, go-karting, cooking classes and market food tours in Seoul, and all of them filter by city or area. Creatrip became a 100% subsidiary of MyRealTrip on 2–3 Dec 2026. Discovery happens on platforms a newcomer cannot buy cheaply: YouTube and Instagram for Western and Japanese visitors, and Xiaohongshu and Douyin for Chinese visitors. Booking lands on Klook, Trip.com, Agoda or home-country agencies.</p>
+<p>The total pool for small paid experiences is modest: my estimate is roughly US$170–420M of GMV a year, on take rates of 15–25%. Only 3.7% of independent visitors booked an "experience" before arriving.</p>
+<p><strong>What would have to be true for it to work:</strong> a supply wedge the incumbents structurally ignore. One candidate is the long tail of Korean-only studios that take bookings by Naver or Instagram DM. That wedge would have to be monetised through a B2B tool, not a consumer brand.</p>
+<p><strong>Thesis fit:</strong> this is a distribution and attention play. It does not remove skill, labour or time from a premium-priced physical good. It fails gates 2–4.</p>
+<hr />
+</section>
+<h2 id="s1">1. What the idea is, and its variants</h2>
+<ul>
+<li><strong>Core:</strong> a two-sided marketplace or aggregator of short experiences for foreign tourists in Korea. It covers discovery, filters (location, type, price, language, duration) and booking.</li>
+<li><strong>Catalogue (per Sung Jae):</strong></li>
+<li>pottery, rock climbing passes, sewing, ring making, go-karting and bungee jumping</li>
+<li>food experiences: cooking classes (kimchi, home cooking, temple food), market and street-food tours, makgeolli and soju tastings, tea ceremonies</li>
+<li><strong>Variants:</strong>
+  1. <strong>Pure listing / affiliate.</strong> Content plus outbound links. Klook pays affiliates about 2–8% (<a href="https://otaplaybook.com/klook-commission-rates/" rel="noopener nofollow" target="_blank">OTA Playbook, 10 Sep 2026</a>) <span class="tag cond">S</span>.
+  2. <strong>Booking marketplace taking commission.</strong> Activities take rates are commonly 15–25% on Klook, about 25% on Viator and 25–30% on GetYourGuide (<a href="https://otaplaybook.com/klook-commission-rates/" rel="noopener nofollow" target="_blank">same</a>) <span class="tag cond">S</span>.
+  3. <strong>Curated packages / merchant model.</strong> Buy inventory and mark it up, which is how Klook handles some tickets (<a href="https://www.sec.gov/Archives/edgar/data/2071502/000121390025108023/ea0248324-08.htm" rel="noopener nofollow" target="_blank">Klook F-1, 10 Nov 2025</a>) <span class="tag pick">V</span>.
+  4. <strong>Concierge.</strong> A human or AI planner that books via DM or Kakao on the tourist's behalf.
+  5. <strong>B2B supply layer.</strong> A booking engine plus channel manager that pushes small-studio inventory to the OTAs and to Google Things to do. Travolution's Bank of Trip and Orderect already do this (see §3).</li>
+</ul>
+<hr />
+<h2 id="s2">2. Demand: Korea tourism market picture</h2>
+<h3>2.1 Arrivals by year</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Year</th>
+<th>Foreign arrivals</th>
+<th>Note</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2019</td>
+<td>17,502,756</td>
+<td>previous record</td>
+<td><a href="https://seoulwindow.com/en/numbers/visitors/" rel="noopener nofollow" target="_blank">KTO via Seoul Window</a> <span class="tag cond">S</span></td>
+</tr>
+<tr>
+<td>2023</td>
+<td>11,031,665</td>
+<td>recovery</td>
+<td>same <span class="tag cond">S</span></td>
+</tr>
+<tr>
+<td>2024</td>
+<td>16,369,629</td>
+<td></td>
+<td><a href="https://touraz.kr/statistics?bbsSeq=310195_1127&amp;boardMode=V&amp;pageCD=index" rel="noopener nofollow" target="_blank">KTO Touraz, Dec 2025 release, 30 Jan 2026</a> <span class="tag pick">V</span></td>
+</tr>
+<tr>
+<td>2025</td>
+<td><strong>18,936,562</strong></td>
+<td>+15.7% YoY, 108.2% of 2019</td>
+<td>same <span class="tag pick">V</span></td>
+</tr>
+<tr>
+<td>2026 Jan–Oct</td>
+<td><strong>19.27M</strong></td>
+<td>+21.8% YoY</td>
+<td><a href="https://en.yna.co.kr/view/AEN20261126003200315" rel="noopener nofollow" target="_blank">Yonhap, 26 Nov 2026</a> · <a href="https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22871" rel="noopener nofollow" target="_blank">MCST, 26 Nov 2026</a> <span class="tag pick">V</span></td>
+</tr>
+<tr>
+<td>2026</td>
+<td>passed <strong>20M on 12 Nov 2026</strong>, a first</td>
+<td></td>
+<td><a href="https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pMenuCD=0302010000&amp;pSeq=22845" rel="noopener nofollow" target="_blank">MCST, 12 Nov 2026</a> <span class="tag pick">V</span></td>
+</tr>
+<tr>
+<td>2026 full year</td>
+<td>about <strong>22.5–23M</strong></td>
+<td>Jan–Oct 19.27M, plus Nov–Dec 2025 (3.12M) grown about 20%</td>
+<td><span class="tag watch">E</span></td>
+</tr>
+</tbody>
+</table></div>
+<h3>2.2 Arrivals by country and region</h3>
+<p><strong>2025 (KTO):</strong>
+- China 5.48M (28.9%)
+- Japan 3.65M (19.3%)
+- Taiwan 1.89M (10.0%)
+- USA 1.48M (7.8%)
+- Hong Kong 0.62M
+- Philippines 0.62M, Vietnam 0.54M, Singapore 0.40M, Indonesia 0.37M, Thailand 0.33M</p>
+<p>Shares are my arithmetic on the 18.94M total. Sources: <a href="https://touraz.kr/statistics?bbsSeq=310195_1127&amp;boardMode=V&amp;pageCD=index" rel="noopener nofollow" target="_blank">Touraz</a> <span class="tag pick">V</span> and <a href="https://seoulwindow.com/en/numbers/visitors/" rel="noopener nofollow" target="_blank">Seoul Window</a> <span class="tag cond">S</span>.</p>
+<p><strong>2026 Jan–Oct:</strong>
+- China 6.07M
+- Japan 3.50M
+- Taiwan 2.06M
+- Hong Kong 0.61M, Philippines 0.58M
+- Americas 1.88M (+13.6%)
+- Europe 1.37M (+21.0%)</p>
+<p>Greater China makes up 45.6% of arrivals. Source: <a href="https://biz.heraldcorp.com/article/10949762" rel="noopener nofollow" target="_blank">Herald, 26 Nov 2026</a> <span class="tag cond">S</span>, citing MCST.</p>
+<h3>2.3 Demographics</h3>
+<p><strong>Gender and age (2026 Jan–Oct):</strong> women 62.3%; visitors in their 20s and 30s 49.6% (<a href="https://biz.heraldcorp.com/article/10949762" rel="noopener nofollow" target="_blank">Herald, 26 Nov 2026</a>) <span class="tag cond">S</span>.</p>
+<p><strong>Age (2025 arrivals, KTO):</strong>
+- 20–29: 24.9%
+- 30–39: 21.4%
+- teens: the fastest-growing group in 2026 (+31.6%)</p>
+<p>Source: <a href="https://seoulwindow.com/en/numbers/visitors/" rel="noopener nofollow" target="_blank">Seoul Window</a> <span class="tag cond">S</span>.</p>
+<p><strong>Women's share by market:</strong> China 66.3%, Japan 67.6%, Taiwan 66.6%, USA 50.7% (same) <span class="tag cond">S</span>.</p>
+<p><strong>2025 International Visitor Survey</strong> (MCST/KCTI; final report Jul 2026; 16,110 respondents). Restated by <a href="https://seoulwindow.com/en/numbers/trip/" rel="noopener nofollow" target="_blank">Seoul Window</a> and <a href="https://www.traveldaily.co.kr/news/articleView.html?idxno=72807" rel="noopener nofollow" target="_blank">TravelDaily, 24 Nov 2026</a>. Official report page: <a href="https://know.tour.go.kr/stat/fReportsOfForeignerDisDetail19Re.do?seq=100527" rel="noopener nofollow" target="_blank">know.tour.go.kr</a>. <span class="tag cond">S</span>: the PDF download failed, so the figures were cross-checked across two restatements.</p>
+<ul>
+<li><strong>Purpose:</strong> leisure 70.9%. Separately, KTO arrival data counts tourism/leisure as 83.5% of entry purposes.</li>
+<li><strong>Trip type:</strong> independent (FIT) 80.1%, group tour 11.5%, flight-and-hotel package 8.3%. Chinese visitors are 89.6% FIT.</li>
+<li><strong>Repeat visits:</strong> 56.6% had been before (43.4% first visit; 25.4% on a 4th visit or later).</li>
+<li><strong>Stay:</strong> 6.5 days on average; 60.5% stay 4–7 days. Japanese visitors stay 3.7 days, Americans 8.3, French 12.1.</li>
+<li><strong>Party:</strong> 29.5% travelled alone; the rest averaged 3.2 companions. With friends 44.6%.</li>
+<li><strong>Satisfaction:</strong> 97.5% satisfied. Language and communication is the weakest item, at 79.3% satisfied.</li>
+</ul>
+<h3>2.4 Spending</h3>
+<p><strong>Totals:</strong>
+- 2025 tourism receipts: <strong>US$21.89B</strong>. Receipts per visitor fell to <strong>US$1,155.8</strong>, below 2019's $1,185.2.
+- 2025 tourism deficit: US$10.76B.
+- Sources: <a href="https://www.yanolja-research.com/brief/view/705" rel="noopener nofollow" target="_blank">Yanolja Research brief, 23 Feb 2026</a> and <a href="https://www.yna.co.kr/view/AKR20260224070100030" rel="noopener nofollow" target="_blank">Yonhap, 24 Feb 2026</a> <span class="tag cond">S</span>.</p>
+<p><strong>Survey spend per visitor:</strong> US$1,802.3 in 2025, down from $1,877.4 in 2024. FIT visitors spend $1,916.9 against $1,493 for group visitors (<a href="https://www.traveldaily.co.kr/news/articleView.html?idxno=72807" rel="noopener nofollow" target="_blank">TravelDaily</a>) <span class="tag cond">S</span>.</p>
+<p><strong>Card spend, 2026 Jan–Oct:</strong> ₩18.03 trillion (+47.2%) (<a href="https://biz.heraldcorp.com/article/10949762" rel="noopener nofollow" target="_blank">Herald</a>) <span class="tag cond">S</span>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Spend</th>
+<th>Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shopping</td>
+<td>₩6.62T</td>
+<td>36.7%</td>
+</tr>
+<tr>
+<td>Accommodation</td>
+<td>₩3.54T</td>
+<td>19.7%</td>
+</tr>
+<tr>
+<td>Medical/wellness</td>
+<td>₩3.01T</td>
+<td>16.7%</td>
+</tr>
+<tr>
+<td>F&amp;B</td>
+<td>₩2.47T</td>
+<td>13.7%</td>
+</tr>
+<tr>
+<td>Other</td>
+<td>₩2.39T</td>
+<td>13.3%</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>No national "leisure/experience" line is published in that release.</strong></li>
+<li>A Korea Labor Institute review is reported to put leisure services at about 3.7% of 2025 foreign card spend (about ₩0.6T), with roughly 75% of that being casinos. <span class="tag fail">U</span>: the PDF download failed and the figure was seen only in a search summary.</li>
+<li>If true, non-casino leisure on cards is about ₩0.15T (~US$110M), and that excludes online prepaid bookings <span class="tag watch">E</span>.</li>
+</ul>
+<p><strong>Duty-free collapse:</strong> duty-free fell from US$17.84B (2019) to US$6.56B (2025). Medical tourism spend reached ₩2.08T, 5.3× its 2019 level. Cruise arrivals rose from 171k to 905k (<a href="https://www.yanolja-research.com/brief/view/705" rel="noopener nofollow" target="_blank">Yanolja Research</a>) <span class="tag cond">S</span>.</p>
+<p><strong>Card-data segments, Jul 2025–Jun 2026</strong> (on-site card spend only; online prepay excluded; <a href="https://datalab.visitkorea.or.kr/common/board/Download.do?bcIdx=311616&amp;cbIdx=1129&amp;streFileNm=26dccede-573c-4eb5-9952-6fc371a4631e.pdf" rel="noopener nofollow" target="_blank">KTO Data Lab "Trend Trip #13"</a>) <span class="tag pick">V</span>:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Segment</th>
+<th>Share of visitors</th>
+<th>On-site card spend per visit</th>
+<th>Average stay</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>General tourists</td>
+<td>91.9%</td>
+<td>₩494k</td>
+<td>4.1 days</td>
+</tr>
+<tr>
+<td>Medical</td>
+<td>7.1%</td>
+<td>₩2.71M</td>
+<td>7.6 days</td>
+</tr>
+<tr>
+<td>Luxury</td>
+<td>0.9% (but 17.7% of spend)</td>
+<td>₩14.7M</td>
+<td>n/a</td>
+</tr>
+<tr>
+<td>Hallyu</td>
+<td>0.5% (Photoism took 39.7% of its photo-studio spend)</td>
+<td>n/a</td>
+<td>n/a</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Seoul only (Seoul Tourism Organization 2025 survey):</strong> ₩2.818M per visitor; 6.0 days; shopping ₩813k. Stay by origin: Europe 9.7 days, Americas 8.5, Japan 3.5. Beauty/medical as a reason to choose Seoul rose to 16.5% (<a href="https://www.etoday.co.kr/news/view/2566204" rel="noopener nofollow" target="_blank">Etoday, 17 Mar 2026</a>) <span class="tag cond">S</span>.</p>
+<p><strong>Chinese FIT survey (KTO Beijing office, n=17,047, published 2026):</strong>
+- Modal spend bands: experiences 301–600 yuan per trip; food 501–1,000 yuan; shopping 1,001–2,000 yuan.
+- Top pain point: payment, cited by 49.9%.
+- Source: <a href="https://datalab.visitkorea.or.kr/common/board/Download.do?bcIdx=311302&amp;cbIdx=1132&amp;streFileNm=1e80dc58-939b-4dab-a694-3c5933935c4b.pdf" rel="noopener nofollow" target="_blank">KTO Data Lab PDF</a> <span class="tag pick">V</span></p>
+<h3>2.5 What visitors do (2025 survey, multiple answers) [S]</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Activity</th>
+<th>Share of visitors</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Food &amp; dining</td>
+<td>81.6%</td>
+</tr>
+<tr>
+<td>Shopping</td>
+<td>80.3%</td>
+</tr>
+<tr>
+<td>Nature &amp; scenery</td>
+<td>53.3%</td>
+</tr>
+<tr>
+<td>Palaces &amp; historic sites</td>
+<td>35.3% (down every year since 2022)</td>
+</tr>
+<tr>
+<td>Museums</td>
+<td>21.4%</td>
+</tr>
+<tr>
+<td>Rest &amp; relaxation</td>
+<td>17.4%</td>
+</tr>
+<tr>
+<td><strong>Traditional culture (hanbok, taekwondo, cooking)</strong></td>
+<td><strong>15.1%</strong> (17.7% in 2024; 24.2% among first-timers vs 4.8% among visitors on their 4th trip or later)</td>
+</tr>
+<tr>
+<td>K-pop venues &amp; filming locations</td>
+<td>13.5%</td>
+</tr>
+<tr>
+<td>Beauty</td>
+<td>12.2%</td>
+</tr>
+<tr>
+<td>Theme parks</td>
+<td>11.5%</td>
+</tr>
+<tr>
+<td><strong>Playing sports</strong></td>
+<td><strong>1.7%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>K-content was the spark of interest for 40.1% of visitors.</li>
+<li>Sources: <a href="https://seoulwindow.com/en/numbers/trip/" rel="noopener nofollow" target="_blank">Seoul Window</a> and <a href="https://www.sooandcarrots.com/insights/foreign-experience-program/" rel="noopener nofollow" target="_blank">Soo &amp; Carrots</a>.</li>
+</ul>
+<p><strong>Implication:</strong> craft and food classes ride on a 15% participation activity whose rate falls with repeat visits. Adrenaline activities (go-kart, bungee, climbing) sit in a roughly 2% niche.</p>
+<h3>2.6 Where they go: regions, districts, foot traffic</h3>
+<p><strong>Regions (2025 survey):</strong> Seoul 76.8% (down from 82.4% in 2022), Busan 15.7%, Gyeonggi 11.2%, Jeju 9.7%. The capital area overall is 81.7% (<a href="https://seoulwindow.com/en/numbers/trip/" rel="noopener nofollow" target="_blank">Seoul Window</a>) <span class="tag cond">S</span>.</p>
+<ul>
+<li>The Seoul Tourism Organization estimates 14.54M foreigners visited Seoul in 2025 <span class="tag cond">S</span>.</li>
+<li>In 2026 Jan–Oct, 28.2% of visitors entered via non-capital airports and ports (<a href="https://biz.heraldcorp.com/article/10949762" rel="noopener nofollow" target="_blank">Herald</a>) <span class="tag cond">S</span>.</li>
+</ul>
+<p><strong>Favourite place (2025 survey):</strong> Myeongdong 17.3%, Hongdae 7.4%, Gyeongbokgung 7.0%, Seongsu 5.0% (11.5% among Japanese visitors), Gangnam 4.5% <span class="tag cond">S</span>.</p>
+<p><strong>Places visited by Seoul visitors (STO 2025):</strong> Myeongdong area 75.8%; Hongdae/Sinchon/Hapjeong 42.2%; Gyeongbokgung 42.2%; Seoul Forest/Seongsu 29.3% (<a href="https://www.etoday.co.kr/news/view/2566204" rel="noopener nofollow" target="_blank">Etoday</a>) <span class="tag cond">S</span>.</p>
+<p><strong>Foot traffic (Seoul AI Foundation, SKT data, 2025 daily average of foreign visitors)</strong> (<a href="https://www.yna.co.kr/view/AKR20260721157400004" rel="noopener nofollow" target="_blank">Yonhap, 22 Jul 2026</a>) <span class="tag cond">S</span>:
+- Myeongdong 100,910 (47.1% of all foot traffic there is foreign)
+- N Seoul Tower 57,370 (55.7% foreign)
+- Samseong/COEX 46,813
+- Gangnam Station 41,210
+- Hongdae 40,213</p>
+<p><strong>Fastest growth (same source):</strong> DDP +12.1%, Hongdae +10.5%, Gwangjang Market +10.4%. Bukhansan averaged 4,015 foreign visitors a day.</p>
+<p><strong>H1 2025 visits (LG U+ roaming users) and card spend (Hana Card)</strong> (<a href="https://www.mk.co.kr/news/economy/11377449" rel="noopener nofollow" target="_blank">Maeil Business, 30 Jul 2025</a>) <span class="tag cond">S</span>:
+- Myeongdong: about 4.55M visits (5.4M in H1 2024)
+- Seogyo-dong (Hongdae): 3.39M visits
+- Seongsu: visits up about 1.5M; foreign card spend ₩131.5B (+226.3%), about 95% fashion/beauty
+- Hana Card ranks Sogong-dong top for spend (₩460.4B), with Gangnam also high
+- BC Card: the "experience" category was 1% of foreign card sales in 2019 vs 7% in 2023, while shopping fell from 79% to 58%; October is the peak month (BC Card, 13 Feb 2024) <span class="tag cond">S</span></p>
+<p><strong>Payhere POS data, Seoul overseas-card spend, Jul–Nov 2025</strong> (<a href="https://payhere.in/blog/tax-refund-service-growth/" rel="noopener nofollow" target="_blank">Payhere, 18 Dec 2025</a>) <span class="tag cond">S</span>:
+- By area: Seongsu 24.5%, Hongdae 20.5%, Itaewon 8.8%
+- Total Seoul overseas-card spend +35.6%; hair salons 3.1×</p>
+<h3>2.7 Seasonality (KTO monthly arrivals)</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Month</th>
+<th>2025</th>
+<th>2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jan</td>
+<td>1.12M</td>
+<td>1.27M</td>
+</tr>
+<tr>
+<td>Feb</td>
+<td>1.14M</td>
+<td>1.43M</td>
+</tr>
+<tr>
+<td>Mar</td>
+<td>1.61M</td>
+<td>2.05M</td>
+</tr>
+<tr>
+<td>Apr</td>
+<td>1.71M</td>
+<td>2.03M</td>
+</tr>
+<tr>
+<td>May</td>
+<td>1.63M</td>
+<td>1.95M</td>
+</tr>
+<tr>
+<td>Jun</td>
+<td>1.62M</td>
+<td>1.99M</td>
+</tr>
+<tr>
+<td>Jul</td>
+<td>1.73M</td>
+<td>2.09M</td>
+</tr>
+<tr>
+<td>Aug</td>
+<td>1.82M</td>
+<td>2.25M (record)</td>
+</tr>
+<tr>
+<td>Sep</td>
+<td>1.70M</td>
+<td>2.06M</td>
+</tr>
+<tr>
+<td>Oct</td>
+<td>1.74M</td>
+<td>2.16M</td>
+</tr>
+<tr>
+<td>Nov</td>
+<td>1.60M</td>
+<td></td>
+</tr>
+<tr>
+<td>Dec</td>
+<td>1.52M</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Sources: <a href="https://seoulwindow.com/en/numbers/visitors/" rel="noopener nofollow" target="_blank">Seoul Window</a>, <a href="https://www.yna.co.kr/view/AKR20251230061900030" rel="noopener nofollow" target="_blank">Yonhap</a> and <a href="https://touraz.kr/statistics?bbsSeq=310195_1127&amp;boardMode=V&amp;pageCD=index" rel="noopener nofollow" target="_blank">Touraz</a> <strong>[S]/[V]</strong>.</li>
+<li>January–February is the trough, roughly 55–65% of the peak months <span class="tag watch">E</span>.</li>
+<li>Some classes stop in heatwaves; for example Potterim suspended classes 23 Jul–11 Aug (<a href="https://english.visitseoul.net/entertainment/Potterim/ENPw0625e" rel="noopener nofollow" target="_blank">VisitSeoul</a>) <span class="tag pick">V</span>.</li>
+</ul>
+<h3>2.8 Discovery and booking by nationality</h3>
+<p><strong>Pre-trip information sources (2025 survey):</strong> websites and apps 71.1%. Among those, social media 60.0%, video 44.6%, Google 34.7%, travel OTAs 29.0%, home-country portals 17.1%, Naver/Daum 16.3%, VisitKorea and other public sites 5.5% (<a href="https://seoulwindow.com/en/numbers/trip/" rel="noopener nofollow" target="_blank">Seoul Window</a>) <span class="tag cond">S</span>.</p>
+<p><strong>What FIT visitors booked before arrival:</strong>
+- accommodation 80.4%, show tickets 9.0%, attractions 5.9%, restaurants 5.5%, day tours 4.9%
+- <strong>experiences (traditional culture, cooking) 3.7%</strong>
+- 14.1% booked nothing</p>
+<p><strong>KTO "2025 potential visitor survey," as reported by <a href="https://www.newstravel.co.kr/news/article.html?no=28097" rel="noopener nofollow" target="_blank">NewsTravel, 10 Nov 2026</a></strong> <span class="tag cond">S</span>:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Market</th>
+<th>Information channels</th>
+<th>Booking channels</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>China</td>
+<td>Douyin 43.6%, Xiaohongshu 32.3%, Bilibili 24.7%</td>
+<td>Trip.com/Qunar (KTO Beijing survey: experiences booked on Ctrip 43.4%)</td>
+</tr>
+<tr>
+<td>Japan</td>
+<td>YouTube 54.0%, Instagram 41.6%, TikTok 28.7%</td>
+<td>Rakuten Travel 22.4%, HIS 18.2%, JTB 17.3%</td>
+</tr>
+<tr>
+<td>Taiwan</td>
+<td>YouTube 66.0%, Facebook 45.2%, Instagram 38.5%</td>
+<td>Lion Travel 27.9%, <strong>Klook 26.7%</strong>, Agoda</td>
+</tr>
+<tr>
+<td>Hong Kong</td>
+<td>YouTube 64.5%, Facebook, Instagram</td>
+<td>Trip.com 44.7%, <strong>Klook 31.2%</strong></td>
+</tr>
+<tr>
+<td>Singapore</td>
+<td></td>
+<td>Agoda 38.3%, <strong>Klook 31.4%</strong></td>
+</tr>
+<tr>
+<td>Vietnam</td>
+<td>Facebook 63.6%, TikTok 63.4%, YouTube 61.9%</td>
+<td>Traveloka 45.3%</td>
+</tr>
+<tr>
+<td>Indonesia</td>
+<td>YouTube 70.1%</td>
+<td>Traveloka 80.2%</td>
+</tr>
+<tr>
+<td>USA</td>
+<td>YouTube 46.6%, Instagram 34.2%</td>
+<td>Expedia 29.5%, Booking 28.1%, Tripadvisor 20.5%</td>
+</tr>
+<tr>
+<td>France / Germany</td>
+<td>YouTube, Instagram</td>
+<td>Booking.com 45.5% / 40.2%</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Chinese tourists use Dianping and Meituan in-destination (<a href="https://www.kochi.kr/blog/dianping-korea-marketing-guide-chinese-tourist-2026" rel="noopener nofollow" target="_blank">KOCHI blog, 2026</a>) <span class="tag cond">S</span>.</li>
+<li><strong>Implication:</strong> no single channel reaches all markets, and every booking endpoint is an incumbent. A new aggregator would need a separate content operation per market.</li>
+</ul>
+<h3>2.9 Booking timing</h3>
+<ul>
+<li><strong>Klook Korea:</strong> the average lead time for activities shrank from 7–10 days to <strong>within 5 days</strong> before the activity date. Experience bookings, including spa and beauty, rose 73% YoY on 50% traffic growth (<a href="https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=03076646645322968" rel="noopener nofollow" target="_blank">Edaily, 30 Jan 2026</a>) <span class="tag cond">S</span>.</li>
+<li><strong>Survey:</strong> only 3.7% of FIT visitors pre-book experiences <span class="tag cond">S</span>. Chinese FIT respondents for 2026 plan trips 1–2 weeks ahead (KTO Beijing survey) <span class="tag pick">V</span>.</li>
+<li><strong>Implication:</strong> experience booking is largely <strong>in-trip and mobile</strong>, so it is won by apps already on the phone (Klook, Naver Map, Trip.com, Dianping) and by Google Maps.</li>
+</ul>
+<h3>2.10 Trends and policy</h3>
+<ul>
+<li><strong>K-culture:</strong> K-content is the spark of interest for 40.1% of visitors (2025 survey) <span class="tag cond">S</span>. Free public cooking classes run by districts (e.g. Songpa-gu: 48 people from 20 countries in 2025, about ₩10M budget) compete with paid ones <span class="tag cond">S</span>.</li>
+<li><strong>Medical and beauty are the growth engine.</strong> On Creatrip, beauty and medical made up about 51% of 2025 transaction value, with hair alone 19% (<a href="https://sports.khan.co.kr/en/article/202601300003007" rel="noopener nofollow" target="_blank">Sports Kyunghyang, 30 Jan 2026</a>) <span class="tag cond">S</span>.</li>
+<li><strong>Visa:</strong> visa-free entry for Chinese group tourists was extended to 31 Dec 2027 (<a href="https://en.edaily.co.kr/news/eda202611265122/" rel="noopener nofollow" target="_blank">EDaily, 26 Nov 2026</a>) <span class="tag cond">S</span>.</li>
+<li><strong>Exchange rate:</strong> about ₩1,310–1,340/US$ in Nov–Dec 2026, a stronger won than in 2024–25 <span class="tag fail">U</span>, from blogs and Edaily headlines.</li>
+<li><strong>Competing destinations:</strong> Jan–Oct 2026, Korea +21.8% while Japan (−2.5%) and Thailand (−4.6%) fell over the same period, per the MCST release (<a href="https://en.yna.co.kr/view/AEN20261126003200315" rel="noopener nofollow" target="_blank">Yonhap, 26 Nov 2026</a>) <span class="tag cond">S</span>.</li>
+</ul>
+<hr />
+<h2 id="s3">3. Supply and competitors</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Player</th>
+<th>What it does in Korea</th>
+<th>Scale / model</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Klook</strong></td>
+<td>Ring making in Hongdae, Seongsu and Jamsil; pottery (moon jar, Gyeonggi); kimchi and cooking classes; Gwangjang food tour; KORAIL and express-bus booking; KTO MoU renewed Jul 2026</td>
+<td>2024 GTV US$2.51B, revenue $417M; 9M 2025 GTV $2.29B; gross profit 11.1% of GTV; withdrew US IPO Oct 2026</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/2071502/000121390025108023/ea0248324-08.htm" rel="noopener nofollow" target="_blank">F-1</a> <span class="tag pick">V</span>, <a href="https://skift.com/2026/10/19/klook-withdraws-u-s-ipo-citing-market-conditions/" rel="noopener nofollow" target="_blank">Skift, 19 Oct 2026</a> <span class="tag cond">S</span>, <a href="https://www.klook.com/newsroom/klook-kto-korea-tourism-partnership/" rel="noopener nofollow" target="_blank">Klook newsroom, 16 Jul 2026</a> <span class="tag pick">V</span></td>
+</tr>
+<tr>
+<td><strong>KKday</strong></td>
+<td>Gwangjang food tour; Paju go-kart day tour</td>
+<td>US$70M Series D, Dec 2024</td>
+<td><a href="https://e27.co/kkday-lands-us70m-funding-to-bolster-mas-in-asia-pacific-ai-projects-20241205/" rel="noopener nofollow" target="_blank">e27</a> <span class="tag cond">S</span></td>
+</tr>
+<tr>
+<td><strong>GetYourGuide</strong></td>
+<td>Seoul cooking class at a local home (460 reviews, 5.0); hanok royal cooking class (294 reviews)</td>
+<td>&gt;€1B revenue in 2025; profitable</td>
+<td><a href="https://www.getyourguide.com/seoul-l197/seoul-korean-cooking-class-at-a-local-home-and-market-tour-t352236/" rel="noopener nofollow" target="_blank">GYG listing</a>, <a href="https://skift.com/2026/12/01/the-surprising-economics-of-travels-biggest-experiences-platforms/" rel="noopener nofollow" target="_blank">Skift, 1 Dec 2026</a> <strong>[V]/[S]</strong></td>
+</tr>
+<tr>
+<td><strong>Viator / Tripadvisor</strong></td>
+<td>Seoul classes &amp; workshops category; one listing with 1,083 reviews</td>
+<td>Experiences revenue $924M (2025)</td>
+<td>Viator fetch returned 403; <a href="https://www.ivisitkorea.com/tours/seoul-kimchi-making-classes/" rel="noopener nofollow" target="_blank">iVisitKorea</a> <span class="tag cond">S</span></td>
+</tr>
+<tr>
+<td><strong>Airbnb Experiences</strong></td>
+<td><strong>Relaunched 13 May 2025</strong> in 650 cities; Kimchi Making Day (794 ratings, 4.94); hanok cooking (296)</td>
+<td>Plus Airbnb Services; "Originals"</td>
+<td><a href="https://news.airbnb.com/airbnb-2025-summer-release" rel="noopener nofollow" target="_blank">Airbnb newsroom</a>, <a href="https://www.airbnb.com/experiences/109157" rel="noopener nofollow" target="_blank">listing</a> <span class="tag pick">V</span></td>
+</tr>
+<tr>
+<td><strong>Creatrip</strong> (now MyRealTrip)</td>
+<td>14 languages, about 2,000 partners; beauty, hair, medical, one-day classes (perfume, ring) with Seongsu/area filters</td>
+<td>1.6M MAU (Dec 2025); GMV +40% in 2025; acquired 100% by MyRealTrip, completed Dec 2026</td>
+<td><a href="https://about.myrealtrip.com/newsroom/2026-12-03-%ED%81%AC%EB%A6%AC%EC%97%90%EC%9D%B4%ED%8A%B8%EB%A6%BD%EC%9E%90%ED%9A%8C%EC%82%AC%ED%8E%B8%EC%9E%85" rel="noopener nofollow" target="_blank">MyRealTrip newsroom, 2 Dec 2026</a> <span class="tag pick">V</span>, <a href="https://creatrip.com/en/spot/list?category=352&amp;middleCategory=885&amp;region=9" rel="noopener nofollow" target="_blank">Creatrip list</a> <span class="tag cond">S</span></td>
+</tr>
+<tr>
+<td><strong>Trazy</strong></td>
+<td>Hongkart street go-kart (7.6k booked), pottery, ski, K-pop; English-speaking FIT focus</td>
+<td>2025 revenue about ₩2.5B; 6–15 staff; holds tourism business registration no. 2016-000102</td>
+<td><a href="https://www.trazy.com/experience/detail/street-go-kart-seoul" rel="noopener nofollow" target="_blank">Trazy listing</a> <span class="tag pick">V</span>, <a href="https://thevc.kr/trazy" rel="noopener nofollow" target="_blank">THE VC</a> <span class="tag cond">S</span></td>
+</tr>
+<tr>
+<td><strong>WAUG</strong></td>
+<td>Activities and tickets, outbound-heavy</td>
+<td>2025 revenue ₩7.9B, net loss ₩2.5B; Hanatour became the #2 shareholder in Mar 2026</td>
+<td><a href="https://www4.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=04339446645352160" rel="noopener nofollow" target="_blank">search summary of Incruit/Edaily</a> <span class="tag cond">S</span></td>
+</tr>
+<tr>
+<td><strong>Konest</strong></td>
+<td>Japanese-language Korea guide and booking</td>
+<td>40 staff</td>
+<td><a href="https://www.konest.com/company/kr/company_01.html" rel="noopener nofollow" target="_blank">Konest</a> <span class="tag cond">S</span></td>
+</tr>
+<tr>
+<td><strong>Travolution</strong> (Bank of Trip / Orderect)</td>
+<td><strong>B2B:</strong> pushes about 300 Korean products to about 50 OTAs; Google Things to do connectivity partner; booking engine for cooking classes and studios</td>
+<td>About 650k foreign buyers in 2025 (about 3.5% of arrivals); about 10 staff; profitable, no VC</td>
+<td><a href="https://www.venturesquare.net/1049987/" rel="noopener nofollow" target="_blank">Venturesquare, 22 Mar 2026</a> <span class="tag cond">S</span></td>
+</tr>
+<tr>
+<td><strong>Naver</strong></td>
+<td>Map plus Booking; "global booking" toggle; <strong>passport verification since 4 Jun 2026</strong>, so no Korean phone is needed; foreign-card fee 3.5% + VAT from 5 Jan 2026</td>
+<td>Dominant local booking rail</td>
+<td><a href="https://navercorp.com/media/pressReleasesDetail?seq=10034359" rel="noopener nofollow" target="_blank">Naver press, 9 Jun 2026</a> <span class="tag pick">V</span>; fee: <a href="https://help.naver.com/service/11712/contents/24301?osType=COMMONOS" rel="noopener nofollow" target="_blank">Naver help</a> <span class="tag cond">S</span></td>
+</tr>
+<tr>
+<td><strong>Google Things to do / Maps</strong></td>
+<td>Booking links via approved partners (Klook, KKday, GYG, WAUG, Orderect)</td>
+<td></td>
+<td><a href="https://support.google.com/google-ads/answer/13189190?hl=en" rel="noopener nofollow" target="_blank">Google Ads help</a> <span class="tag cond">S</span></td>
+</tr>
+<tr>
+<td><strong>Trip.com, Pelago, Headout</strong></td>
+<td>Pelago lists Seoul perfume classes</td>
+<td></td>
+<td><a href="https://www.pelago.com/en-US/activity/phezq497p-seoul-perfume-making-experience-at-gn-perfume-studio-bangbae-branch-seoul/" rel="noopener nofollow" target="_blank">Pelago</a> <span class="tag cond">S</span></td>
+</tr>
+</tbody>
+</table></div>
+<h3>3.1 Is each example category already bookable? (spot checks, Dec 2026)</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Bookable on global/Korea OTAs?</th>
+<th>Typical direct price</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ring making</td>
+<td><strong>Yes.</strong> Klook lists Hoan (Hongdae, 200+ booked), Atelier Hosoo (Hongdae, Seongsu, Jamsil; US$55.55) and UNIU Seongsu (300+ booked); also Creatrip and Viator</td>
+<td>₩40–70k</td>
+<td>Same-day pickup; 1–2 h; private or per team <span class="tag pick">V</span></td>
+</tr>
+<tr>
+<td>Pottery</td>
+<td><strong>Yes:</strong> Klook, Trazy, Airbnb, GYG</td>
+<td>Wheel ₩60–90k; hand-building ₩50–80k (Gru ₩70k with max 2 people; Craftpractise ₩60k, booked via Naver; Join Seoul ₩90k for 1–30 guests)</td>
+<td>3–4 weeks of firing makes pickup hard for tourists; EMS shipping ₩30–80k (<a href="https://www.haniseoul.com/travels/korea/korean-pottery-making-class-seoul-english" rel="noopener nofollow" target="_blank">HaniSeoul</a>, <a href="https://potterygru.kr/" rel="noopener nofollow" target="_blank">Gru</a>, <a href="https://www.craftpractise.com/56" rel="noopener nofollow" target="_blank">Craftpractise</a>) <strong>[V]/[S]</strong></td>
+</tr>
+<tr>
+<td>Climbing day pass</td>
+<td><strong>Mostly walk-in, not on OTAs</strong></td>
+<td>The Climb about ₩22k, plus ₩3k shoes</td>
+<td>Low-price, walk-in; nothing to aggregate (<a href="http://theclimb.co.kr/english/" rel="noopener nofollow" target="_blank">search summary</a>) <span class="tag cond">S</span></td>
+</tr>
+<tr>
+<td>Sewing</td>
+<td><strong>Thin supply.</strong> Iumpium's hanbok skirt class (₩40–60k, Airbnb, 2018–19) appears inactive</td>
+<td>₩30–60k one-day</td>
+<td><span class="tag cond">S</span>; no current OTA listing confirmed <span class="tag fail">U</span></td>
+</tr>
+<tr>
+<td>Go-karting</td>
+<td><strong>Yes:</strong> Trazy (Hongkart, weekend only, 7.6k booked); KKday Paju day tour; Jeju on Trazy</td>
+<td>₩25k/h direct</td>
+<td>Rain cancels <span class="tag pick">V</span></td>
+</tr>
+<tr>
+<td>Bungee</td>
+<td>Gapyeong River Land 50 m, phone booking; Klook sells Seoul Land Sky X (50 m free-fall)</td>
+<td>₩40–50k</td>
+<td><span class="tag cond">S</span></td>
+</tr>
+<tr>
+<td>Kimchi / cooking class</td>
+<td><strong>Yes, saturated:</strong> Klook (OME, K-Food), GYG, Airbnb, Viator; one listing has 1,083 reviews</td>
+<td>Kimchi US$30–35; cooking US$53–112 (median about US$96–102 for class plus market tour)</td>
+<td><a href="https://seoulwindow.com/en/guides/seoul-food-tours-booked/" rel="noopener nofollow" target="_blank">Seoul Window, 14 Aug 2026</a>, <a href="https://www.ivisitkorea.com/tours/seoul-kimchi-making-classes/" rel="noopener nofollow" target="_blank">iVisitKorea</a> <span class="tag cond">S</span></td>
+</tr>
+<tr>
+<td>Market / street-food tour</td>
+<td><strong>Yes:</strong> Klook Gwangjang (206 reviews, US$71–75), KKday</td>
+<td></td>
+<td><span class="tag pick">V</span></td>
+</tr>
+<tr>
+<td>Temple food</td>
+<td>Korea Temple Food Center (Jogye Order): English class on Saturdays; 1,144 foreign participants in 2025 (+66%); Templestay had 48,843 foreign participants in 2024 across 158 temples</td>
+<td></td>
+<td><a href="https://www.kbuddhism.com/pressrelease?page=7&amp;wr_id=9860" rel="noopener nofollow" target="_blank">kbuddhism/Seoul Economic, 21 Jan 2026</a>, <a href="https://www.mcst.go.kr/english/policy/pressView.jsp?pSeq=559" rel="noopener nofollow" target="_blank">MCST, 4 Nov 2025</a> <span class="tag cond">S</span></td>
+</tr>
+<tr>
+<td>Makgeolli / sool making</td>
+<td>Subsidised public classes (Bukchon Sool Gallery ₩13k, 16 seats, monthly); private ones on OTAs</td>
+<td></td>
+<td><a href="https://korean.visitseoul.net/hallyu/K-LIQUORPROGRAM/KONhor604" rel="noopener nofollow" target="_blank">VisitSeoul</a> <span class="tag pick">V</span></td>
+</tr>
+<tr>
+<td>Tea ceremony</td>
+<td>Exists (Temple Food Center tea and confectionery; Insadong teahouses); OTA depth not checked</td>
+<td></td>
+<td><span class="tag fail">U</span></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Location filters:</strong> Klook filters by city and area, and Creatrip by region and neighbourhood (e.g. "Classes &amp; Workshops in Seongsu"). Airbnb and GYG map their results. The gap is the <strong>long tail</strong>, not the filter.</p>
+<h3>3.2 The real gap: fragmentation</h3>
+<ul>
+<li>Many small studios take bookings only via Naver Booking, Instagram DM or KakaoTalk, often in Korean only. Deposits are paid by bank transfer, and no-shows are not refunded (<a href="https://www.haniseoul.com/ko/travels/korea/how-to-book-one-day-class-seoul-without-korean-phone" rel="noopener nofollow" target="_blank">HaniSeoul guide, 27 Nov 2026</a>) <span class="tag cond">S</span>.</li>
+<li>This friction is <strong>shrinking</strong>:</li>
+<li>Naver has offered passport verification since 4 Jun 2026.</li>
+<li>Naver has accepted foreign cards for prepaid bookings since before Jan 2026.</li>
+<li>Naver Map translates reviews (<a href="https://navercorp.com/media/pressReleasesDetail?seq=10034359" rel="noopener nofollow" target="_blank">Naver</a>) <span class="tag pick">V</span>.</li>
+<li>Klook and the KTO are running "digital transformation" of small businesses under the July 2026 MoU <span class="tag pick">V</span>.</li>
+<li>Tourists paying through an OTA typically pay <strong>more</strong> than direct customers, because of the commission markup (<a href="https://www.haniseoul.com/ko/travels/korea/how-to-book-one-day-class-seoul-without-korean-phone" rel="noopener nofollow" target="_blank">HaniSeoul</a>) <span class="tag cond">S</span>.</li>
+</ul>
+<hr />
+<h2 id="s4">4. Supply-side pain and commissions</h2>
+<ul>
+<li><strong>Activities OTA take rates:</strong> Klook 15–25% (negotiated, unpublished); Viator about 25% plus about US$29 per product; GetYourGuide 25–30% with a 30% default (<a href="https://otaplaybook.com/klook-commission-rates/" rel="noopener nofollow" target="_blank">OTA Playbook</a>) <span class="tag cond">S</span>.</li>
+<li><strong>Klook's actual economics:</strong> gross profit is 11.1% of GTV (9M 2025), which suggests a blended net take after costs well below headline commissions (<a href="https://www.sec.gov/Archives/edgar/data/2071502/000121390025108023/ea0248324-08.htm" rel="noopener nofollow" target="_blank">F-1</a>) <span class="tag pick">V</span>.</li>
+<li><strong>Domestic class platforms:</strong> Somssidang charges 18% including payment fees; Frip 19.8% (<a href="https://njobreview.com/hustle/frip-host/guide" rel="noopener nofollow" target="_blank">search summary</a>) <span class="tag cond">S</span>.</li>
+<li><strong>Naver foreign-card fee:</strong> 3.5% + VAT <span class="tag cond">S</span>.</li>
+<li><strong>Main operator pain</strong> (Travolution's founder): "no in-house booking system for foreigners." Operators manage OTAs via Excel, fax and email (<a href="https://www.venturesquare.net/1049987/" rel="noopener nofollow" target="_blank">Venturesquare</a>) <span class="tag cond">S</span>.</li>
+<li><strong>Inbound startups' pain:</strong> foreign card payments fail on Korean PG/auth flows. Some set up Hong Kong or Singapore entities to use Stripe (<a href="https://www.mt.co.kr/tech/2026/07/05/2026062315081778623" rel="noopener nofollow" target="_blank">MoneyToday, 5 Jul 2026</a>) <span class="tag cond">S</span>.</li>
+</ul>
+<hr />
+<h2 id="s5">5. Food experiences: specifics</h2>
+<ul>
+<li><strong>Supply:</strong></li>
+<li>home cooks and professional chefs running home studios (Mangwon, Insadong hanok)</li>
+<li>cooking-studio companies (OME at Gyeongdong market)</li>
+<li>market-tour guides</li>
+<li>the Jogye Order (temple food)</li>
+<li>public bodies (Songpa-gu, the Seoul Agro-Fisheries corporation at Garak market, free classes for residents)</li>
+<li>traditional-liquor galleries</li>
+<li><strong>Demand:</strong></li>
+<li>Food &amp; dining is the #1 activity (81.6%) and #1 reason for choosing Korea (61.7%), but almost all of that is ordinary restaurant meals.</li>
+<li>Card F&amp;B was 13.7% of 2026 Jan–Oct spend (₩2.47T), and that <strong>includes restaurants</strong>. No official split exists for cooking classes or food tours.</li>
+<li>"Traditional culture (hanbok, taekwondo, cooking)" participation is 15.1% <span class="tag cond">S</span>.</li>
+<li>The temple-food centre's 1,144 foreigners a year shows how small individual programs are <span class="tag cond">S</span>.</li>
+<li><strong>Prices:</strong> kimchi US$30–35; cooking US$53–112; Gwangjang tour US$71–75 <span class="tag cond">S</span>. Group sizes run 4–10 for home classes and up to 24 for public classes.</li>
+<li><strong>Frictions specific to food:</strong>
+  1. <strong>Alcohol.</strong> Serving makgeolli or wine in a paid class requires a general-restaurant (일반음식점) registration plus a liquor-sale notice to the tax office. "Free" glasses can still breach the rules, and liquor made in class needs a manufacturing or trial licence (<a href="https://i.nts.go.kr/comm/nttFileDownload.do?fileKey=d662330676906faed3e938948a8472eb" rel="noopener nofollow" target="_blank">NTS FAQ PDF</a> <span class="tag cond">S</span>; <a href="https://blog.yooltax.com/207" rel="noopener nofollow" target="_blank">tax-advisor blog, 1 Dec 2026</a> <span class="tag cond">S</span>). Many small classes likely operate in a grey zone <span class="tag watch">E</span>, which is a liability risk for an aggregator that books them.
+  2. <strong>Hygiene and allergies.</strong> Diet options (halal, vegan, gluten-free) are a selling point on the top listings.
+  3. <strong>Minimum group sizes.</strong> OME needs 3 people; Potterim cancels bookings under 3.
+  4. <strong>Weather and heat.</strong></li>
+<li><strong>Effect on the verdict:</strong> adding food <strong>enlarges the catalogue</strong> but adds the <strong>most crowded</strong> category. Cooking classes and market tours are the single most mature Korea experience segment on Klook, GYG, Airbnb and Viator, with listings carrying hundreds to 1,000+ reviews. The verdict is unchanged, and if anything weaker for a generalist consumer site.</li>
+</ul>
+<hr />
+<h2 id="s6">6. Unit economics sketch [E]</h2>
+<p><strong>Commission per booking at a 20% take</strong> (FX assumed at ~₩1,350/US$):</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Experience</th>
+<th>Price</th>
+<th>Commission</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pottery</td>
+<td>₩60–90k</td>
+<td>₩12–18k (≈ US$9–13)</td>
+</tr>
+<tr>
+<td>Ring making</td>
+<td>US$55</td>
+<td>≈ US$11</td>
+</tr>
+<tr>
+<td>Cooking class</td>
+<td>US$55–110</td>
+<td>US$11–22</td>
+</tr>
+<tr>
+<td>Food tour</td>
+<td>US$72</td>
+<td>≈ US$14</td>
+</tr>
+<tr>
+<td>Go-kart</td>
+<td>₩25k</td>
+<td>₩5k (≈ US$4)</td>
+</tr>
+<tr>
+<td>Bungee</td>
+<td>₩45k</td>
+<td>≈ US$7</td>
+</tr>
+<tr>
+<td>Climbing day pass</td>
+<td>₩22k</td>
+<td>≈ US$3</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Average party is about 2 people, so revenue per order is roughly <strong>US$15–35</strong>.</li>
+</ul>
+<p><strong>Market pool:</strong>
+- 22.5M visitors × 10–25% booking one paid small experience × about 1.5 people × about US$50 ≈ <strong>US$170–420M GMV</strong>.
+- Narrower: if only "traditional culture" participants (15.1%) count, about <strong>US$250M</strong>.
+- Take revenue at 15–25% is about <strong>US$25–100M for the whole category</strong>, and Klook, Creatrip, Airbnb, GYG and others already hold most of it.
+- Cross-check: the unverified card-data line for non-casino leisure is about US$110M (on-site only).</p>
+<p><strong>CAC:</strong>
+- Tourists are mostly one-trip buyers. In 2025, 43.4% were first-timers and participation in culture experiences falls with repeat visits.
+- Repeat purchase is therefore low, so CAC must be recovered on 1–2 orders (US$15–35 each).
+- Paid search CPCs for "Seoul cooking class" were not measured <span class="tag fail">U</span>.
+- Incumbent reach to compete with: Creatrip has about 700k social followers (MoneyToday, 5 Jul 2026) <span class="tag cond">S</span> and Klook runs 30,000 creators under its KTO programme <span class="tag pick">V</span>.
+- MoneyToday (5 Jul 2026) also reports that tourists find information on social media but don't know Korean services <span class="tag cond">S</span>.</p>
+<p><strong>Operations:</strong>
+- refunds for weather and minimum-size cancellations
+- 4–6 support languages (EN, ZH-CN, ZH-TW, JA, plus SEA languages)
+- payment acquiring for foreign cards
+- possible travel-business registration (§8)</p>
+<p><strong>Defensibility options:</strong>
+- exclusive inventory, which is weak: studios multi-home
+- SEO and content per market
+- community
+- a B2B supply-side tool, the most defensible because it sits in the studio's daily workflow</p>
+<hr />
+<h2 id="s7">7. Thesis fit (five gates)</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Gate</th>
+<th>Result</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Premium gap</td>
+<td>Weak / fail</td>
+<td>A small "OTA premium" exists (OTA price &gt; direct), but that markup is the marketplace's fee, not a premium the idea removes</td>
+</tr>
+<tr>
+<td>2. Cause: skill/labour/time/presence/selection</td>
+<td>Fail for the aggregator</td>
+<td>The value <em>is</em> the human instructor's presence and skill; aggregating does not automate it</td>
+</tr>
+<tr>
+<td>3. Verifiable, no status value</td>
+<td>Partial</td>
+<td>Experiences are verifiable, but much demand is Instagram/status-driven (Seongsu, "aesthetic" classes)</td>
+</tr>
+<tr>
+<td>4. ~10× gain</td>
+<td>Fail</td>
+<td>Search and booking are already near-zero-friction on Klook and Naver; no 10× cost or speed gain is available</td>
+</tr>
+<tr>
+<td>5. Premium capture first</td>
+<td>n/a</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Sharper variant tested: "AI language-and-ops layer for Korean-only studios."</strong> Multilingual listing generation, live AI interpretation during class, foreign-card checkout, and channel-manager push to Klook, GYG, Airbnb, Naver and Google.</p>
+<ul>
+<li><strong>What it removes:</strong> the language <em>skill and presence</em> constraint. Today only English-capable instructors can sell to tourists, so the bookable supply could rise sharply (a reach gain).</li>
+<li><strong>Against it:</strong></li>
+<li>It is still software and a service. It doesn't touch the physical good.</li>
+<li>Travolution (Orderect / Bank of Trip), Naver global booking and Klook's KTO programme already cover much of it.</li>
+<li>Live translation is commoditised on phones.</li>
+<li><strong>Fit:</strong> borderline at best. A fast-follow, not a thesis pick.</li>
+</ul>
+<hr />
+<h2 id="s8">8. Risks</h2>
+<ul>
+<li><strong>Incumbents and consolidation.</strong> Klook (KTO partner), Creatrip inside MyRealTrip (Dec 2026), Airbnb's relaunch, and Trip.com for Chinese visitors.</li>
+<li><strong>Discovery is owned by others:</strong> Google, Naver Map (passport auth since Jun 2026), Xiaohongshu O2O (0% commission beta, <a href="https://www.kochi.kr/blog/xiaohongshu-o2o-offline-korea-store-strategy-2026" rel="noopener nofollow" target="_blank">KOCHI, 2026</a>) <span class="tag cond">S</span>, Dianping, Instagram.</li>
+<li><strong>Low switching costs and multi-homing</strong> suppliers.</li>
+<li><strong>Regulation:</strong></li>
+<li>Selling or arranging travel products for foreigners appears to require <strong>comprehensive travel-business registration (종합여행업)</strong>, with paid-in capital of ₩50M or more.</li>
+<li>A pure intermediary that doesn't handle the contract or payment <em>may</em> not need it (<a href="https://www.110.go.kr/data/counselView.do?num=B01_687211" rel="noopener nofollow" target="_blank">110 call-centre FAQ</a>, <a href="https://www.itaemoffice.com/info/manual-1012" rel="noopener nofollow" target="_blank">administrative-agent note</a>) <span class="tag fail">S/U</span>: needs a primary legal read of the Tourism Promotion Act.</li>
+<li>Trazy displays a tourism business registration number <span class="tag pick">V</span>.</li>
+<li>Alcohol and food rules (see §5).</li>
+<li><strong>Payments:</strong> foreign-card failure on Korean PGs; Naver's 3.5% fee; refunds and chargebacks.</li>
+<li><strong>FX:</strong> a stronger won (about ₩1,310–1,340/US$ late 2026 <span class="tag fail">U</span>) raises prices in tourists' home currencies.</li>
+<li><strong>Seasonality:</strong> January–February trough; summer heat closures.</li>
+<li><strong>Trend dependence:</strong> K-content drives 40.1% of interest; a K-wave reversal or a China–Korea political shock would hit demand <span class="tag watch">E</span>.</li>
+<li><strong>Shocks:</strong> COVID led WAUG to lay off about half its staff (Seoul Economic Daily, 15 Jun 2020) <span class="tag cond">S</span>.</li>
+</ul>
+<hr />
+<h2 id="s9">9. Failures, pivots and acquisitions</h2>
+<ul>
+<li><strong>Creatrip</strong> → acquired 100% by MyRealTrip (board decision Sep 2026; completed Dec 2026) <span class="tag pick">V</span>. </li>
+<li><strong>Travolution</strong> pivoted from the B2C Seoul Pass to B2B distribution. The founder's reason: "marketing competition with capital-rich global OTAs is not feasible for a startup" <span class="tag cond">S</span>.</li>
+<li><strong>WAUG:</strong> halved staff in 2020; still loss-making in 2025 (−₩2.5B); Hanatour stake in 2026 <span class="tag cond">S</span>.</li>
+<li><strong>Trazy:</strong> 14 years old, 6–15 staff, revenue about ₩2.5B. Survived but stayed small <span class="tag cond">S</span>.</li>
+<li><strong>Klook:</strong> withdrew its US IPO in Oct 2026; net loss widened to $141.5M for 9M 2025 (<a href="https://skift.com/2026/10/19/klook-withdraws-u-s-ipo-citing-market-conditions/" rel="noopener nofollow" target="_blank">Skift</a>) <span class="tag cond">S</span>.</li>
+<li><strong>Domestic analogues:</strong></li>
+<li>Class101: revenue fell from ₩86.6B (2021) to ₩28.2B (2025); returned to an operating profit of ₩1.4B after restructuring (<a href="https://enterprise.ai.kr/column/class101-insight/" rel="noopener nofollow" target="_blank">Enterprise, 23 Sep 2026</a>) <span class="tag cond">S</span>.</li>
+<li>Frip: 2025 revenue ₩3.6B, operating loss ₩0.41B, about ₩22.4B raised in total (<a href="https://www.openbizdata.com/frientrip/" rel="noopener nofollow" target="_blank">OpenBizData</a>) <span class="tag cond">S</span>.</li>
+<li>저니앤조이트래블 and 트리버 (Triver) are listed as closed (<a href="https://thevc.kr/compare/journeynjoytravel-vs-trazy-vs-triebertrip-vs-waug" rel="noopener nofollow" target="_blank">THE VC</a>) <span class="tag cond">S</span>.</li>
+<li><strong>Airbnb Experiences</strong> relaunched on 13 May 2025 in 650 cities, alongside a new Services product <span class="tag pick">V</span>.</li>
+</ul>
+<h2 id="s10">10. Domestic comparison: context only</h2>
+<ul>
+<li>Domestic one-day class platforms exist and charge similar commissions: Somssidang 18% and Frip 19.8%.</li>
+<li>Naver Booking is the default rail for Korean customers.</li>
+<li>The domestic market is not easier. Frip's revenue is only ₩3.6B after 12 years, and Class101 shrank.</li>
+<li><strong>Implication:</strong> small offline classes are a low-revenue category to aggregate in either market.</li>
+</ul>
+<hr />
+<h2 id="s11">11. Strongest counterarguments to my verdict</h2>
+<ol>
+<li><strong>Supply is genuinely under-listed.</strong> Most small studios in Seongsu, Hongdae and Yeonnam (perfume, leather, candles, silver) are on Naver and Instagram only. A curator with 300+ exclusive Korean-only studios could be the long tail Klook can't onboard profitably.</li>
+<li><strong>Demand is growing about 20% a year</strong> and diversifying (Western and Taiwanese visitors growing faster). Klook Korea experience bookings grew 73% in 2025.</li>
+<li><strong>In-trip mobile booking (within 5 days) favours map-first UX.</strong> A "what can I do near me in the next 3 hours" product could win where OTAs are catalogue-first.</li>
+<li><strong>AI lowers the cost</strong> of multilingual content and support, which was the incumbents' moat.</li>
+</ol>
+<p><strong>Rebuttals:</strong>
+1. Naver and Klook are attacking exactly this long tail.
+2. "Near me now" is Google Maps' and Naver Map's home turf.
+3. AI lowers costs for incumbents too.</p>
+<hr />
+<h2 id="s12">12. What would have to be true</h2>
+<ul>
+<li>There are <strong>at least 1,000 bookable studios</strong> in Seoul's tourist districts that are not on Klook, Creatrip or Airbnb. This is testable by desk research (§13).</li>
+<li>Those studios would <strong>pay or accept</strong> a 15–20% take, or a SaaS fee, and supply English or AI-translated sessions.</li>
+<li><strong>Cheap acquisition</strong> exists: for example, ranking organically for long-tail queries ("silver ring class Seongsu English"), or a distribution deal with hotels or eSIM/airport channels.</li>
+<li>Regulation allows the chosen model without 종합여행업 registration, or registration is affordable (₩50M capital).</li>
+</ul>
+<h2 id="s13">13. Next steps: no outreach, no spend</h2>
+<ol>
+<li><strong>Long-tail count (cheap desk validation).</strong>
+   - Sample 3 districts (Seongsu, Hongdae/Yeonnam, Ikseon/Insadong).
+   - List the Naver Map "공방/원데이클래스" results.
+   - Cross-check each against Klook, Creatrip, Airbnb and GYG.
+   - Measure the % not listed and the % with English info.
+   - About 1 day of work; this is the single most decision-relevant number.</li>
+<li><strong>Review-count census</strong> by category on Klook, GYG and Airbnb (cooking, pottery, ring, perfume, go-kart) as demand proxies. Plus Google Trends for "Seoul cooking class / pottery class / ring making" by country.</li>
+<li><strong>Read the primary sources:</strong>
+   - the 2025 International Visitor Survey PDF, for spend by item and experience participation by nationality
+   - Tourism Promotion Act Article 4 and its enforcement decree, for platform registration
+   - the Liquor Licence Act, for food classes with alcohol</li>
+<li><strong>Price-gap scrape.</strong> Same class, OTA price vs Naver price, across 30 listings. This sizes the "OTA premium" and the room for a cheaper channel.</li>
+<li><strong>SEO gap check.</strong> Search 50 long-tail English, Japanese and Chinese queries; see who ranks; estimate difficulty with free tools.</li>
+<li><strong>Decide:</strong> only if steps 1 and 4 show a large unlisted, under-served long tail, test the B2B variant (§7) against Travolution and Naver.</li>
+</ol>
+<h2 id="s14">14. Unverified or not found</h2>
+<ul>
+<li>The 2025 survey PDF could not be downloaded (POST-only), so its figures come from two consistent restatements.</li>
+<li>The KLI "leisure services 3.7% of card spend / 75% casino" figure (PDF failed).</li>
+<li>Viator pages: the fetch got a 403.</li>
+<li>Klook listing counts per category weren't extracted.</li>
+<li>No Google Trends data.</li>
+<li>No paid-search CPCs.</li>
+<li>FX levels (blog sources).</li>
+<li>Klook's actual Korea take rate (unpublished).</li>
+<li>Sewing-class supply (only old listings found).</li>
+<li>Climbing and bungee prices come from search summaries.</li>
+<li>The travel-business registration requirement for a pure intermediary.</li>
+<li>Naver's 3.5% foreign-card fee (help page aborted; from a search summary).</li>
+<li>X/Twitter gave no useful founder or tech signal on this topic (one query, all noise).</li>
+</ul>
+<p class="note">Desk research only. No operators, platforms or people were contacted, and nothing was spent. All times are KST.</p>
+</main></body></html>
